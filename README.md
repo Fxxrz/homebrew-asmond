@@ -17,9 +17,10 @@ Asmond supports Apple Silicon and native Intel Macs. Optional power, thermal and
 
 ## Nightly channel preparation
 
-Stable stays available as `asmond`. Nightly support is prepared in Asmond's
-installer/package builder; this tap does not yet contain a downloadable Nightly
-formula because no Nightly package has been published. After the first tested
+Stable stays available as `asmond`. Asmond 1.2.0 includes Nightly channel
+support in its installer/package builder. This tap does not yet contain a
+downloadable Nightly formula because no Nightly package has been published.
+After the first tested
 Nightly and its pinned formula are published:
 
 ```sh
