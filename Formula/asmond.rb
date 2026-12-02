@@ -1,8 +1,8 @@
 class Asmond < Formula
   desc "macOS terminal power, thermal and activity monitor"
   homepage "https://github.com/Fxxrz/asmond"
-  url "https://github.com/Fxxrz/asmond/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "12f737182c0344f8ae33d117e6667e7204776d5d9fc6e6672fd2f09710fd3ce9"
+  url "https://github.com/Fxxrz/asmond/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "7d88230ace8889be8785618a3ee8db907ed63bff8ba6eb101dca6fa1a79eca3b"
   license "MIT"
 
   depends_on :macos
