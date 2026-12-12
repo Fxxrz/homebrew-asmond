@@ -1,8 +1,8 @@
 class Asmond < Formula
   desc "macOS terminal power, thermal and activity monitor"
   homepage "https://github.com/Fxxrz/asmond"
-  url "https://github.com/Fxxrz/asmond/archive/refs/tags/v1.3.1.tar.gz"
-  sha256 "caa806ef38d27ae2b3131146f8f6cd220adc7e2c1799195af768ef8e1a8e35ac"
+  url "https://github.com/Fxxrz/asmond/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "0a59cac4b9f33ef352a02c336d910e22ed8b1ec0ec44b5edd582a19cbefada4c"
   license "MIT"
 
   depends_on :macos
@@ -11,7 +11,7 @@ class Asmond < Formula
   def install
     python = formula_opt_bin("python@3.14")/"python3.14"
     libexec.install "asmond.py"
-    libexec.install Dir["asmond_*.py"]
+    libexec.install "asmond_app"
     (bin/"asmond").write <<~EOS
       #!/bin/sh
       exec "#{python}" "#{libexec}/asmond.py" "$@"
